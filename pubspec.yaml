@@ -1,0 +1,22 @@
+name: test_app
+description: A reusable Flutter library for handling PDF printing and shared preferences logic within the Test App ecosystem.
+version: 1.0.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+  printing: ^5.13.4
+  pdf: ^3.11.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  assets:
+    - assets/images/dabur_logo.png
