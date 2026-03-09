@@ -1,6 +1,7 @@
 name: test_app
 description: A reusable Flutter library for handling PDF printing and shared preferences logic within the Test App ecosystem.
 version: 1.0.0
+repository: https://github.com/survesufiyan/test_app
 
 environment:
   sdk: ^3.8.1
